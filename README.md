@@ -1,6 +1,6 @@
 # Fazah Shaikh — Marketing Portfolio
 
-I'm a digital marketer who works at the intersection of content, growth, and AI tools. I don't just execute — I document, iterate, and build systems around what works.
+I'm a digital marketer who works at the intersection of content, growth, and AI tools. I don't just execute; I document, iterate, and build systems around what works.
 
 ---
 
